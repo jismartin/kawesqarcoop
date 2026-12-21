@@ -1,20 +1,38 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata from this file."
-title: "Kawesqarcoop: model and analysis code for 'Safety nets for risky cooperation: an agent-based model inspired by Kawésqar whaling'"
-version: "2.0.0"
-# date-released: set when the release is published
+title: "KawesqarCoop: Cooperative Model and Simulation Analysis"
+version: "v2.0.0"
+# date-released: set to the date of the GitHub release
 type: software
 authors:
+  - family-names: "Briz i Godino"
+    given-names: "Ivan"
+    orcid: "https://orcid.org/0000-0002-6262-9360"
+    affiliation: "ERAAUB, Department of History and Archaeology, Institute of Archaeology–IAUB, University of Barcelona, Barcelona, Spain"
   - family-names: "Santos Martín"
     given-names: "José Ignacio"
-    affiliation: "Universidad de Burgos"
+    orcid: "https://orcid.org/0000-0002-6653-043X"
+    affiliation: "Department of Management Engineering, Universidad de Burgos, Burgos, Spain"
+  - family-names: "Ahedo"
+    given-names: "Virginia"
+    orcid: "https://orcid.org/0000-0002-9812-388X"
+    affiliation: "Department of Management Engineering, Universidad de Burgos, Burgos, Spain"
+  - family-names: "Álvarez"
+    given-names: "Myrian Rosa"
+    orcid: "https://orcid.org/0000-0002-1931-8428"
+    affiliation: "Centro Austral de Investigaciones Científicas–CONICET, Ushuaia, Argentina; ERAAUB, Department of History and Archaeology, Institute of Archaeology–IAUB, University of Barcelona, Barcelona, Spain"
+  - family-names: "Galán"
+    given-names: "José Manuel"
+    orcid: "https://orcid.org/0000-0003-3360-7602"
+    affiliation: "Department of Management Engineering, Universidad de Burgos, Burgos, Spain"
 repository-code: "https://github.com/jismartin/kawesqarcoop"
-abstract: "Model and analysis code of the revised article. It keeps the published model and the Latin hypercube analysis of release 1.0.1 and adds a single NetLogo model with the variants used in the additional experiments (without redistribution, without hunting premium, uniform compression and egalitarian specification of the social payoffs, initial populations), their BehaviorSpace experiments with fixed random seeds, and the scripts and notebooks that reproduce every figure, table and value of the article."
+abstract: "NetLogo agent-based model and analysis code of the article 'Safety Nets for Risky Cooperation: An Agent-Based Model Inspired by Kawésqar Whaling' (Journal of Artificial Societies and Social Simulation). Version 2.0.0 corresponds to the revised article: it keeps the published model and the Latin hypercube analysis of version 1.0.1 (original submission, https://doi.org/10.5281/zenodo.21454819) and adds a single NetLogo model with the variants used in the additional experiments (without redistribution, without hunting premium, uniform compression and egalitarian specification of the social payoffs, initial populations), their BehaviorSpace experiments with fixed random seeds, and the scripts and notebooks that reproduce every figure, table and value of the article."
 license: "MIT"
 keywords:
-  - simulation
-  - modelling
-  - analysis
-  - cooperative
-# DOI of release 1.0.1; replace with the DOI of this release once it is archived on Zenodo
-doi: "10.5281/zenodo.21454819"
+  - Kawésqar
+  - risky cooperation
+  - redistribution
+  - agent-based modeling
+  - hunter-gatherers
+  - social norms
+  - NetLogo
