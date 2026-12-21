@@ -1,0 +1,32 @@
+// Figure A1: sequence of events within a tick of the published model (procedure go of model/kawesqar_v01.nlogo,
+// identical in model/kawesqar_v02.nlogo with its switches off). Render with:
+//   dot -Tpng -Gdpi=300 figA1_flowchart.dot -o ../../figures/revision/FigA1_flowchart.png
+//   dot -Tsvg figA1_flowchart.dot -o ../../figures/revision/FigA1_flowchart.svg
+digraph tick {
+  graph [rankdir=TB, fontname="Liberation Sans", nodesep=0.35, ranksep=0.22, pad=0.15];
+  node  [shape=box, style="rounded,filled", fillcolor="#f2f5f9", color="#4a5a6a", fontname="Liberation Sans", fontsize=10, width=3.4, margin="0.12,0.06"];
+  edge  [color="#4a5a6a", arrowsize=0.7];
+
+  start [label="Start of tick t\npropensities h_i, g_i of every agent", shape=box, style="filled", fillcolor="#dde6f0"];
+  s1 [label="1. Reset tick-level variables\n(behaviors, harm, resources, social payoff, fitness)"];
+  s2 [label="2. Behavior: hunt with prob. h_i; help with prob. g_i\n(independent Bernoulli draws)"];
+  s3 [label="3. Harm: each hunter is harmed with prob. δ\n(lasts this tick only)"];
+  s4 [label="4. Production: unharmed agents get r⁰ ~ CN(0.2); harmed get 0\nHunt succeeds with logistic prob. of x_t (Eq. A1)\nIf success: unharmed hunters get r⁰ ~ CN(0.8)"];
+  s5 [label="5. Redistribution: helpers pool all their resources;\npool shared equally among helpers and hunters (Eqs. A2–A3)"];
+  s6 [label="6. Social payoff c_i ~ CN(0.8 / 0.5 / 0.2)\nby number of cooperative behaviors (Eq. A4)"];
+  s7 [label="7. Fitness F_i = r_i^θ · c_i^(1−θ)  (Eq. 1)"];
+  s8 [label="8. Imitation in random pairs: lower-fitness agent\ncopies both propensities of the other"];
+  s9 [label="9. Mutation: with prob. m, h_i and g_i ~ U(0, 1)"];
+  s10 [label="10. Record statistics: mean propensities,\nfraction harmed, probability of success"];
+  end_ [label="Tick t + 1", shape=box, style="filled", fillcolor="#dde6f0"];
+
+  start -> s1 -> s2 -> s3 -> s4 -> s5 -> s6 -> s7 -> s8 -> s9 -> s10 -> end_;
+
+  node [shape=note, style="filled", fillcolor="#fff7e0", color="#a08a50", fontsize=9, width=2.2];
+  v5 [label="Variant without redistribution:\nstep 5 is skipped"];
+  v6 [label="Variants: no hunting premium;\nuniform compression (d);\negalitarian (p, s)"];
+  edge [style=dashed, arrowhead=none, color="#a08a50"];
+  s5 -> v5; s6 -> v6;
+  {rank=same; s5; v5}
+  {rank=same; s6; v6}
+}

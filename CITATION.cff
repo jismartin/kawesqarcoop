@@ -1,19 +1,20 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata from this file."
-title: "Initial Release: Final Model and Simulation Analysis"
-version: "1.0.1"
-date-released: "2026-07-20"
+title: "Kawesqarcoop: model and analysis code for 'Safety nets for risky cooperation: an agent-based model inspired by Kawésqar whaling'"
+version: "2.0.0"
+# date-released: set when the release is published
 type: software
 authors:
   - family-names: "Santos Martín"
     given-names: "José Ignacio"
     affiliation: "Universidad de Burgos"
 repository-code: "https://github.com/jismartin/kawesqarcoop"
-abstract: "This release includes the final version of the model and the accompanying simulation analysis. It provides the implementation, supporting materials, and results needed to reproduce and review the model behavior under the simulated scenarios."
+abstract: "Model and analysis code of the revised article. It keeps the published model and the Latin hypercube analysis of release 1.0.1 and adds a single NetLogo model with the variants used in the additional experiments (without redistribution, without hunting premium, uniform compression and egalitarian specification of the social payoffs, initial populations), their BehaviorSpace experiments with fixed random seeds, and the scripts and notebooks that reproduce every figure, table and value of the article."
 license: "MIT"
 keywords:
   - simulation
   - modelling
   - analysis
   - cooperative
+# DOI of release 1.0.1; replace with the DOI of this release once it is archived on Zenodo
 doi: "10.5281/zenodo.21454819"

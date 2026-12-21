@@ -12,7 +12,10 @@ dependencies:
   - statsmodels
   - scikit-learn
   - interpret
+  - graphviz        # `dot` command, for Figure A1 (scripts/figures/figA1_flowchart.dot)
+  - jupyter         # to run the notebooks
 
+  # The scripts of the revised article were checked with interpret 0.7.8 and scikit-learn 1.7.2.
   # The following are built-in to Python; no extra packages needed:
   # - pickle
   # - xml.etree.ElementTree
