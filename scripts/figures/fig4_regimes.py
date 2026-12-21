@@ -1,9 +1,9 @@
-"""Figure 4: behavioural regimes HH / HL / LL of the Latin hypercube (LHS).
+"""Figure 4: behavioral regimes HH / HL / LL of the Latin hypercube (LHS).
 
 Input: results/behaviour_clusters_by_experiment.csv (written by notebooks/lhs_analysis_clustering_behaviour.ipynb):
 Ward partition with k = 3 on the mean propensities to hunt and to help only, for the 1,000 LHS experiments.
 Experiments between regimes: individual silhouette < 0.25.
-(a) parameter space theta x probability of harm (mu, m and N vary across the design); (b) behavioural space.
+(a) parameter space theta x probability of harm (mu, m and N vary across the design); (b) behavioral space.
 
 Usage:  python fig4_regimes.py
 """
@@ -16,7 +16,7 @@ from style import apply_style, save, panel_label, PALETTE, MARKER, LABEL, INK, P
 
 LEGEND = {'HH': 'HH: high hunting, high helping',
           'HL': 'HL: high hunting, low helping',
-          'LL': 'LL: low cooperation with transient bursts'}
+          'LL': 'LL: low hunting, low helping'}
 ORDER = ['HH', 'HL', 'LL']
 
 
@@ -30,7 +30,7 @@ def main():
 
     fig, axs = plt.subplots(1, 2, figsize=(PAGE_WIDTH, 3.75), gridspec_kw={'wspace': 0.32})
     panels = [(axs[0], 'theta', 'harm', LABEL['theta'], LABEL['harm'], 'Parameter space'),
-              (axs[1], 'hunt', 'help', 'Mean propensity to hunt', 'Mean propensity to help', 'Behavioural space')]
+              (axs[1], 'hunt', 'help', 'Mean propensity to hunt', 'Mean propensity to help', 'Behavioral space')]
     for ax, x, y, xl, yl, title in panels:
         for r in ORDER:                                   # fixed order; intermediate experiments on top
             g = d[d['regime'] == r]

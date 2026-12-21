@@ -173,8 +173,9 @@ def threshold_edges(ax, z, bx, by, threshold, valid=None, **kw):
 # NetLogo grids (BehaviorSpace): reading, regime of each cell and regime maps
 # ---------------------------------------------------------------------------------------------------------------
 REGIME_ORDER = ['HH', 'HL', 'LH', 'LL']
-REGIME_LABEL = {'HH': 'HH: hunting and helping', 'HL': 'HL: hunting only', 'LH': 'LH: helping only',
-                'LL': 'LL: neither'}
+# Same names as in the text and in Figure 4 (regime of each cell by majority, propensity > 0.5)
+REGIME_LABEL = {'HH': 'HH: high hunting, high helping', 'HL': 'HL: high hunting, low helping',
+                'LH': 'LH: low hunting, high helping', 'LL': 'LL: low hunting, low helping'}
 HATCH_LH = '////'   # "helping only": no colour of its own (no 4th colour passes the CVD check), hatched
 
 

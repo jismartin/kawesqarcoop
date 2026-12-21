@@ -70,7 +70,7 @@ def compression():
         notes.append(f'd={g:.2f} (means {means}): ' + ', '.join(f'{r} {pct(cc, r):.1f}%' for r in ['HH', 'HL', 'LH', 'LL'])
                      + f'; split cells {int(cc["split"].sum())}')
     axs[0].set_ylabel('Probability of harm')
-    fig.legend(handles=regime_legend(include_lh=False), loc='lower center', ncol=4, bbox_to_anchor=(0.5, -0.12))
+    fig.legend(handles=regime_legend(include_lh=False), loc='lower center', ncol=2, bbox_to_anchor=(0.5, -0.18))
     save(fig, 'FigF2_uniform_compression', '\n'.join(notes))
 
 
